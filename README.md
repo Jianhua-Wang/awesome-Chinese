@@ -54,6 +54,7 @@ A curated list of resources for learning Chinese/Mandarin, inspired by awesome l
 ## HSK & Exams
 - [Official HSK Practice Sites](http://www.chinesetest.cn/index.do) [B–A] [F] — Sample tests and vocab lists for HSK 1–6/HSK 3.0.
 - [Mock Test Platforms](https://hskacademy.com/hsk-test-online) [I–A] [F] — Timed practice with scoring and analytics.
+- [HSKTest.online HSK 1 Reading Practice](https://www.hsktest.online/diagnostic/hsk-1) [B] [F] — Unofficial reading and language quizzes with answer review and separate drills; no listening or speaking.
 ## Communities & Social
 - [Reddit r/ChineseLanguage](https://www.reddit.com/r/ChineseLanguage/) [B–A] [F] — Q&A, resources, study tips.
 - [Chinese Forums](https://www.chinese-forums.com/) [B–A] [F] — Long-form discussions and logs.
