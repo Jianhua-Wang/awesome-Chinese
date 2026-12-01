@@ -44,6 +44,7 @@ A curated list of resources for learning Chinese/Mandarin, inspired by awesome l
 - [University Classes](https://online-learning.harvard.edu/course/introduction-chinese-language-and-culture) [B–A] [$] — Structured curriculum and assessment.
 - [Confucius Institutes & Community Centers](https://www.chinese.cn/) [B–I] [$] — Local/remote classes.
 - [iTalki](https://www.italki.com/) / [Preply](https://preply.com/) [B–A] [$] — 1:1 lessons with native tutors.
+- [Z Turns Chinese Coaching](https://zturnsgo.com/coaching) [$] — Paid one-to-one Mandarin coaching for workplace conversations, HSK preparation, and executive travel.
 ## Typing, Writing & Calligraphy
 - [Skritter](https://skritter.com/) [B–A] [$] — Stroke order, handwriting practice, retention.
 - [TypingMandarin](https://www.typingmandarin.com/) [B–A] [F] — Pinyin/zhuyin typing drills and dictation.
